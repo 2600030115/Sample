@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #a9e7ea;
+}
+header {
+    background-color: rgb(34, 181, 255);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 5px;
+}
+nav a:hover {
+    background-color: white;
+    color: tomato;
+}
+.welcome {
+    text-align: center;
+    padding: 30px;
+    background-color: lightpink;
+}
+.categories {
+    padding: 20px;
+}
+.category-list {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.category-list div {
+    background-color: white;
+    padding: 15px;
+    border-radius: 5px;
+}
+.restaurants {
+    padding: 20px;
+}
+.restaurant-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.card:hover {
+    background-color: #ffd061;
+    transform: scale(1.03);
+}
+.card h3 {
+    color: tomato;
+}
+.card ul {
+    line-height: 1.8;
+}
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

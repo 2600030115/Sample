@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Smart Campus Dashboard</title>
+            <style>
+            :root {
+                --primary-color: blue;
+                --bg-color: greenyellow;
+                --card-bg: rgb(0, 238, 255);
+                --text-color: black;
+                --border-color: rgb(6, 55, 134);
+            }
+            [data-theme="dark"] {
+                --primary-color: lightblue;
+                --bg-color: black;
+                --card-bg: #333333;
+                --text-color: white;
+                --border-color: white;
+            }
+            body {
+                margin: 0;
+                font-family: Arial;
+                background-color: var(--bg-color);
+                color: var(--text-color);
+            }
+            header {
+                background-color: var(--card-bg);
+                padding: 15px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            nav a {
+                color: var(--text-color);
+                text-decoration: none;
+                margin: 10px;
+            }
+            nav a:hover {
+                color: var(--primary-color);
+            }
+            button {
+                background-color: var(--primary-color);
+                color: white;
+                padding: 10px;
+                border: none;
+                cursor: pointer;
+            }
+            .container {
+                padding: 20px;
+            }
+            .dashboard {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 15px;
+                container-type: inline-size;
+            }
+            .card {
+                background-color: var(--card-bg);
+                color: var(--text-color);
+                padding: 15px;
+                border: 1px solid var(--border-color);
+                animation: move 1s;
+            }
+            .card h2 {
+                color: var(--primary-color);
+            }
+            .card:hover {
+                transform: translateY(-5px);
+            }
+            .card:has(.important) {
+                border: 2px solid var(--primary-color);
+            }
+            @container (max-width: 500px) {
+                .card {
+                    padding: 10px;
+                }
+            }
+            @keyframes move {
+                from {
+                    opacity: 0;
+                }
+                to {
+                    opacity: 1;
+                }
+            }
+            @media (prefers-reduced-motion: reduce) {
+                * {
+                    animation: none;
+                    transition: none;
+                }
+            }
+            @media (max-width: 600px) {
+                .dashboard {
+                    grid-template-columns: 1fr;
+                }
+                header {
+                    flex-direction: column;
+                }
+            }
+            </style>
+    </head>
+    <body>
+                <header>
+                <h2>KL University</h2>
+                    <nav>
+                        <a href="#home">Home</a>
+                        <a href="#events">Events</a>
+                        <a href="#clubs">Clubs</a>
+                        <a href="#services">Services</a>
+                    </nav>
+                    <button onclick="changeTheme()" id="themeButton">Dark Mode</button>
+                </header>
+                <div class="container" id="home">
+                    <h1>Smart Campus Dashboard</h1>
+                    <p>Welcome to KL University Campus Dashboard!</p>
+                <div class="dashboard">
+                <div class="card" id="events">
+                    <h2>Campus Events</h2>
+                    <p>Find upcoming college events and workshops.</p>
+                    <p>Upcoming Event: Technical Fest</p>
+                </div>
+                <div class="card" id="clubs">
+                    <h2>Student Clubs</h2>
+                    <p>Explore different student clubs and activities.</p>
+                    <p>Featured Club: Coding Club</p>
+                </div>
+                <div class="card">
+                    <h2>Announcements</h2>
+                    <p class="important">Check important university notices and updates.</p>
+                    <a href="https://lms.kluniversity.in/mod/forum/view.php?id=143720">View Announcements</a>
+                </div>
+                <div class="card" id="services">
+                    <h2>Campus Services</h2>
+                    <p>Get information about library, hostel and transport.</p>
+                    <p>Available Service: Library</p>
+                </div>
+            </div>
+        </div>
+        <script>
+        function changeTheme() {
+            var page = document.documentElement;
+            var button = document.getElementById("themeButton");
+            if (page.getAttribute("data-theme") == "dark") {
+                page.setAttribute("data-theme", "light");
+                button.innerHTML = "Dark Mode";
+            }
+            else {
+                page.setAttribute("data-theme", "dark");
+                button.innerHTML = "Light Mode";
+            }
+        }
+        </script>
+        </body>
+</html>

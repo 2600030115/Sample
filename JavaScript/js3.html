@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>Java Script-3</title>
+    </head>
+    <body>
+        <h2>Enter a Number</h2>
+        <input type="number" id="number1" placeholder="Enter first number"/><br><br>
+        <input type="number" id="number2" placeholder="Enter second number"/><br><br>
+        <button onclick="add()">Add</button>
+        <button onclick="sub()">Subtract</button>
+        <button onclick="multiply()">Multipy</button>
+        <button onclick="divide()">Divide</button>
+        <h3 id="result"></h3>
+
+        <script>
+            function add(){
+                let a= Number(document.getElementById("number1").value);
+                let b= Number(document.getElementById("number2").value);
+                let sum=a+b;
+                document.getElementById("result").innerHTML="Addition Result="+sum;
+            }
+            function sub(){
+                let a= Number(document.getElementById("number1").value);
+                let b= Number(document.getElementById("number2").value);
+                let sub=a-b;
+                document.getElementById("result").innerHTML="Subtraction Result="+sub;
+            }
+            function multiply(){
+                let a= Number(document.getElementById("number1").value);
+                let b= Number(document.getElementById("number2").value);
+                let multiplication=a*b;
+                document.getElementById("result").innerHTML="Multiplication Result="+multiplication;
+            }
+            function divide(){
+                let a= Number(document.getElementById("number1").value);
+                let b= Number(document.getElementById("number2").value);
+                let divide=a/b;
+                document.getElementById("result").innerHTML="Division Result="+divide;
+            }
+            
+
+        </script>
+    </body>
+</html>

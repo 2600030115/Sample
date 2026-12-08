@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Arrays Example</title>
+    </head>
+    <body>
+        <h2>JavaScript Array Example</h2>
+        <p id="result"></p>
+        <script>
+            
+            let employee=
+            [{  empid:110, empname:"Uma",       empdept:"cse",      empsal:80000 },
+             {  empid:113, empname:"Shanmukha", empdept:"ece",      empsal:50000 },
+             {  empid:170, empname:"Sri",       empdept:"eee",      empsal:30000 },
+             {  empid:115, empname:"Vaishnavi", empdept:"cse",      empsal:100000}];
+
+            for(let emp of employee){
+                document.write(emp.empid+"  "+emp.empname+"  "+emp.empdept+"  "+emp.empsal+"<br>");
+            }
+             let employeeName =employee.filter((emp)=>emp.empsal>30000).map((emp)=>emp.empname);
+            document.write("employees with more than 30 thousand salary is:"+employeeName.join(", "),);
+             let totalSalary =employee.reduce((sum,salary)=> sum+salary.empsal,0);
+            document.write("<br> total="+totalSalary);
+            let averageSalary=totalSalary/employee.length;
+            document.write("<br>Average Salary:"+averageSalary);
+            let employeesalaryincrease=employee.map((emp)=>{emp.empsal += emp.empsal*0.1;});
+            document.write("<br>Employees with salary increased:");
+            document.write(employee.map((emp)=>emp.empname).join(", "));
+            let cseemp=employee.filter((emp)=>emp.empdept==="cse");
+            document.write("<br>Employees in CSE department:");
+            document.write(cseemp.map((emp)=>emp.empname).join(", "));
+        </script>    
+    </body>
+</html>

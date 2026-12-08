@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> netra 4 </title>
+        <link rel="stylesheet" href="netra3.css">
+    </head>
+    <body>
+        <header class="navbar">
+            <div class="brand-section">
+                <div class="logo">N</div>
+                <h1 class="brand-name">NETRA</h1>
+            </div>
+            <div class="title-section">
+                <h2>- Mission Control</h2>
+                <p> Smart Rover Fleet. Intelligent Campus</p>
+            </div>
+            <div class="right-section">
+                <div class="status">
+                <span class="status-dot"></span>
+                <span>Live-Simulated Telemetry</span>
+                </div>
+                <div class="header-right">
+                    <span class = "online-dot"></span>
+                    <span>SYSTEM ONLINE</span>
+                    <strong id="clock">--:--:--</strong>
+                </div>
+                <button class="dispatch-btn">
+                    Dispatch Mission
+                </button>
+            </div>
+        </header>
+        <main class="page">
+        <section class="kpi-grid">
+            <article class="kpi-card">
+                <span>ROVERS ONLINE</span>
+                <h2 id="online-count">6 / 6</h2>
+                <p> Active rover units</p>
+            </article>
+            <article class="kpi-card">
+                <span>AVERAGE BATTERY</span>
+                <h2 id="average-battery">76%</h2>
+                <p> Fleet battery level</p>
+            </article>
+            <article class="kpi-card">
+                <span>OPEN ALERTS</span>
+                <h2 id="alert-count">0</h2>
+                <p> Requires attention</p>
+            </article>
+            <article class="kpi-card">
+                <span>DISTANCE TODAY</span>
+                <h2 id="distance">13.6 km</h2>
+                <p> Total simulated distance</p>
+            </article>
+        </section>
+        <section id="dashboard" class="section-heading">
+            <div>
+                <h2>Fleet Overview</h2>
+                <p>Monitor all campus rover activities.</p>
+            </div>
+            <span class="live-tag">LIVE MONITORING</span>
+        </section>
+        <script src="netra4.js"></script>
+        </main>
+    </body>
+</html>

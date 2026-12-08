@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>IMAGES AND AUDIO and many more</title>
+    </head>
+    <body>
+        <figure>
+            <img src="c:\Users\vaish\Downloads\pintrest pins\doraemon\3d68fe20b4c30af2904649431fe9b06d.jpg" width="200 "alt="Doraemon"/>
+            <figcaption>Doraemon</figcaption>
+        </figure>
+        <hr>
+        <figure>
+            <pre>
+        int a=10
+        int b=20
+        int sum= a+b
+        printf("%d",sum)
+            </pre>
+            <figcaption> Code</figcaption>
+        </figure>
+        <h2>Audio example</h2>
+        <audio controls>
+            <source src="C:\Users\vaish\Downloads\doraemon_theme.mp3" type="audio/mpeg">
+            <source src="C:\Users\vaish\Downloads\doraemon_theme.wav" type="audio/mpeg">
+            your browser does not support audio
+        </audio>
+        <h2>Video example</h2>
+        <video width="400" height="250" controls>
+            <source src="C:\Users\vaish\Downloads\doraemon doa dora episode.mp4" type="video/mp4">
+            Your browser does not support this video
+        </video>
+        <track src="C:\Users\vaish\Downloads\doraemon_theme.vtt" kind="subtitles" srclang="en" label="english" default>
+    <h2>IFRAME EXAMPLE</h2>
+    <iframe src="https://kluniversity.in" width="500" height="300"></iframe>
+    <h2> pdf example</h2>
+    <embed src="c:\Users\vaish\Downloads\26EC1101E Module 2 Skilling -Student Version.pdf" type="application/pdf"width="500" height="300">
+        <h2> object example </h2>
+        
+        <object data="C:\Users\vaish\Downloads\26EC1101E Module 2 Skilling -Student Version.pdf" type="application/pdf" width="500" height="500"> object</object>
+
+        <h2> picture example</h2>
+        <picture>
+            <source media="(max-width:600px)" srcset="small.jpg">
+            <source media="(min-width:601px)" srcset="large.jpg">
+            <img src="large.jpg" alt="doraemon" width="500">
+
+        </picture>
+
+        <h2>canvas example</h2>
+        <canvas id="mycanvas" width="300" height="150" style="border:1px solid black;">
+        </canvas>
+        <script>
+            var c=document.getElementById("mycanvas");
+            var ctx=c.getContext("2d");
+            ctx.fillStyle="blue";
+            ctx.fillRect(20,30,150,80);
+        </script>
+
+    </body>
+</html>

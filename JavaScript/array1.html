@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Arrays Example</title>
+    </head>
+    <body>
+        <h2>JavaScript Array Example</h2>
+        <p id="result"></p>
+        <script>
+            // first
+        // let students=["Uma","Shanmukha","Sri","Vaishnavi"];
+        // document.getElementById("result").innerHTML=students;
+        // document.write(students[0]+"<br>");
+        // document.write(students[1]+"<br>");
+        // document.write(students[2]+"<br>");
+        // document.write(students[3]+"<br>");
+            //second
+        // let fruits=["Apple","Banana","Mango"];
+        // document.write(fruits);
+        // fruits.pop();
+        // document.write(fruits);
+        //  fruits.push("orange");
+        // document.write(fruits);
+        //third
+        let students=["Uma","Shanmukha","Sri","Vaishnavi"];
+        document.getElementById("result").innerHTML=students;
+            // document.write(students[0]+"<br>");
+            // document.write(students[1]+"<br>");
+            // document.write(students[2]+"<br>");
+            // document.write(students[3]+"<br>");
+        document.write("<br>Array Length: "+students.length);
+        console.log("Before:"+students);
+        document.write("<br>before: "+students);
+        students.push("Siri");
+        console.log("After:"+students);
+        document.write("<br>After: "+students);
+        students.pop();
+        console.log("After pop:"+students);
+        document.write("<br>After pop: "+students);
+        students.shift();
+        console.log("After shift:"+students);
+        document.write("<br>After shift: "+students);
+        students.unshift("Siri");
+        console.log("After unshift:"+students);
+        document.write("<br>After unshift: "+students);
+        document.getElementById("result").innerHTML=students;
+        </script>
+    </body>
+</html>

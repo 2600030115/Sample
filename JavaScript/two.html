@@ -1,0 +1,18 @@
+<html>
+    <head>
+        <title>Java Script-2</title>
+    </head>
+    <body>
+        <h2>Enter your Name</h2>
+        <input type="text" id="username" placeholder="Enter your Name" />
+        <button onclick="greet()">Submit</button>
+        <h3 id="result"></h3>
+
+        <script>
+            function greet(){
+                let name= document.getElementById("username").value;
+                document.getElementById("result").innerHTML="Hello  "+name+", Welcome!";
+            }
+        </script>
+    </body>
+</html>

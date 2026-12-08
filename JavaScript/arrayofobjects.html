@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Arrays Example</title>
+    </head>
+    <body>
+        <h2>JavaScript Array Example</h2>
+        <p id="result"></p>
+        <script>
+            //first array of objects 
+            // let students=
+            // [{  name:"Uma",age:17,marks:95},
+            //  {  name:"Shanmukha",age:17,marks:95},
+            //  {  name:"Sri",age:17,marks:95},
+            //  {  name:"Vaishnavi",age:17,marks:95}]
+            //  console.log(students);
+            //  document.write(students[0].name+"<br>");
+            //  document.write(students[0].age+"<br>");
+            //  document.write(students[0].marks+"<br>");
+            //arrow functions :
+            // let addition=(a,b)=>{
+            //     return a+b;
+            // };
+            // let add=(a,b)=>a+b;
+            // let message=()=>"hlo"
+            // document.write(addition(10,20)+"<br>");
+            // document.write(add(50,20));
+            // document.write(message());
+
+            //array methods:filter and map
+            let marks=[35,45,55,65,75,85,95];
+            // let result=marks.filter(mark=>mark>70);
+            // document.write(result);
+
+            // let result=marks.map(mark=>mark+5);//for increasing marks of all elemnts in an array by 5 marks 
+            // document.write(result);
+
+            let total=marks.reduce((sum,mark)=>{
+                return sum+mark;
+            },0);
+            document.write("total="+total);
+        </script>
+               
+    </body>
+
+</html>
+    
